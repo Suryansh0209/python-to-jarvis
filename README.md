@@ -6,7 +6,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Building%20in%20Public-00B4D8?style=for-the-badge)
-![Stage](https://img.shields.io/badge/Stage-Day%201%20(v0.1)-2EA043?style=for-the-badge)
+![Version](https://img.shields.io/badge/Version-v0.1-2EA043?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 
 </div>
