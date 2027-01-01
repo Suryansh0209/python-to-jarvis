@@ -1,4 +1,4 @@
-# Day 1: Mini Jarvis (Text Version)
+# JARVIS - Personal Python AI Assistant (v0.1)
 # Concepts: print(), variables, input(), if/else
 
 print("===================================")
@@ -28,4 +28,4 @@ elif choice == "3":
 elif choice == "4":
     print(f"\nJarvis: Excellent choice, {name}! Let's create some futuristic buildings.")
 else:
-    print(f"\nJarvis: Samjha nahi '{choice}', par koi na — main abhi Day 1 pe hoon, jaldi smart ban jaunga!")
+    print(f"\nJarvis: Samjha nahi '{choice}', par koi na — main abhi seekh raha hoon, jaldi smart ban jaunga!")
